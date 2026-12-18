@@ -26,6 +26,7 @@
 📄 **[`Gym_Membership_Manager_SRS_Final.docx`](./Gym_Membership_Manager_SRS_Final.docx)** &nbsp;|&nbsp; 📑 **[`Gym_Membership_Manager_Final_Report.pdf`](./docs/Gym_Membership_Manager_Final_Report.pdf)**
 
 #### Final Submission Deliverables & Team (`SAD301 — Software Engineering`)
+- **Full Organized Package (`00`–`07` + Consolidated PDF):** [`Gym_Membership_Manager_Final_Submission/`](./Gym_Membership_Manager_Final_Submission)
 - **Team Members:** `حذيفة محمد عبد الظاهر` (`UC-1`, `UC-4`) · `زياد أحمد عباس` (`UC-2`, `UC-6`) · `محمد أحمد محمد عبد السميع` (`UC-3`) · `اياد وليد فتحي` (`UC-5`) · `ملك هاني` (`UC-7`)
 - **DFD Deliverables:** [`DFD_Context_Diagram.png`](./docs/DFD_Context_Diagram.png) & [`DFD_Level_0.png`](./docs/DFD_Level_0.png) (6 processes, 6 data stores, balanced 1:1 with backend ORM & APIs)
 - **4 Class-Based Sequence Diagrams:** Covers `UC-1`, `UC-2`, `UC-4`, **NEW `UC-5: Schedule Fitness Class`** ([`Seq_3_UC5_Schedule_Fitness_Class.png`](./docs/Seq_3_UC5_Schedule_Fitness_Class.png)) and [`Seq_4_UC2_UC5_Trainer_Roster_PT.png`](./docs/Seq_4_UC2_UC5_Trainer_Roster_PT.png).
@@ -165,6 +166,7 @@ cd frontend; npm run build         # Verifies production Vite bundle
 📄 **[`Gym_Membership_Manager_SRS_Final.docx`](./Gym_Membership_Manager_SRS_Final.docx)** &nbsp;|&nbsp; 📑 **[`التقرير النهائي المجمّع (PDF)`](./docs/Gym_Membership_Manager_Final_Report.pdf)**
 
 #### فريق العمل ومستندات التسليم النهائي
+- **المجلد المنظم الكامل (`00`–`07` + التقرير المجمّع):** [`Gym_Membership_Manager_Final_Submission/`](./Gym_Membership_Manager_Final_Submission)
 - **أعضاء الفريق:** **حذيفة محمد عبد الظاهر** (`UC-1`, `UC-4`) · **زياد أحمد عباس** (`UC-2`, `UC-6`) · **محمد أحمد محمد عبد السميع** (`UC-3`) · **اياد وليد فتحي** (`UC-5`) · **ملك هاني** (`UC-7`)
 - **مخططات تدفق البيانات (DFD):** [`DFD_Context_Diagram.png`](./docs/DFD_Context_Diagram.png) و [`DFD_Level_0.png`](./docs/DFD_Level_0.png)
 - **مخططات التتابع الـ 4:** تغطي `UC-1`, `UC-2`, `UC-4`, والمخطط الرابع الجديد لـ **`UC-5: Schedule Fitness Class`** ([`Seq_3_UC5_Schedule_Fitness_Class.png`](./docs/Seq_3_UC5_Schedule_Fitness_Class.png)) مع [`Seq_4_UC2_UC5_Trainer_Roster_PT.png`](./docs/Seq_4_UC2_UC5_Trainer_Roster_PT.png).
