@@ -23,7 +23,12 @@
 
 **Gym Membership Manager** (*Benha Fit Core Gym*) is a full-stack web application engineered strictly **1:1** from the official Software Requirements Specification document:
 
-📄 **[`Gym_Membership_Manager_SRS_Final.docx`](./Gym_Membership_Manager_SRS_Final.docx)** *(included at the repository root)*
+📄 **[`Gym_Membership_Manager_SRS_Final.docx`](./Gym_Membership_Manager_SRS_Final.docx)** &nbsp;|&nbsp; 📑 **[`Gym_Membership_Manager_Final_Report.pdf`](./docs/Gym_Membership_Manager_Final_Report.pdf)**
+
+#### Final Submission Deliverables & Team (`SAD301 — Software Engineering`)
+- **Team Members:** `حذيفة محمد عبد الظاهر` (`UC-1`, `UC-4`) · `زياد أحمد عباس` (`UC-2`, `UC-6`) · `محمد أحمد محمد عبد السميع` (`UC-3`) · `اياد وليد فتحي` (`UC-5`) · `ملك هاني` (`UC-7`)
+- **DFD Deliverables:** [`DFD_Context_Diagram.png`](./docs/DFD_Context_Diagram.png) & [`DFD_Level_0.png`](./docs/DFD_Level_0.png) (6 processes, 6 data stores, balanced 1:1 with backend ORM & APIs)
+- **4 Class-Based Sequence Diagrams:** Covers `UC-1`, `UC-2`, `UC-4`, **NEW `UC-5: Schedule Fitness Class`** ([`Seq_3_UC5_Schedule_Fitness_Class.png`](./docs/Seq_3_UC5_Schedule_Fitness_Class.png)) and [`Seq_4_UC2_UC5_Trainer_Roster_PT.png`](./docs/Seq_4_UC2_UC5_Trainer_Roster_PT.png).
 
 Rather than adding arbitrary out-of-scope features, every database table, API endpoint, business rule, UI screen, and automated test in this repository directly realizes the models, diagrams, and requirements defined in the SRS:
 
@@ -157,7 +162,12 @@ cd frontend; npm run build         # Verifies production Vite bundle
 
 تطبيق **إدارة عضويات الجيم (Benha Fit Core Gym)** هو نظام ويب متكامل (Full-Stack) تم تصميمه وتطويره **بالمطابقة الكاملة (1:1)** مع وثيقة توصيف المتطلبات الهندسية النهائية المرفقة في جذر المستودع:
 
-📄 **[`Gym_Membership_Manager_SRS_Final.docx`](./Gym_Membership_Manager_SRS_Final.docx)**
+📄 **[`Gym_Membership_Manager_SRS_Final.docx`](./Gym_Membership_Manager_SRS_Final.docx)** &nbsp;|&nbsp; 📑 **[`التقرير النهائي المجمّع (PDF)`](./docs/Gym_Membership_Manager_Final_Report.pdf)**
+
+#### فريق العمل ومستندات التسليم النهائي
+- **أعضاء الفريق:** **حذيفة محمد عبد الظاهر** (`UC-1`, `UC-4`) · **زياد أحمد عباس** (`UC-2`, `UC-6`) · **محمد أحمد محمد عبد السميع** (`UC-3`) · **اياد وليد فتحي** (`UC-5`) · **ملك هاني** (`UC-7`)
+- **مخططات تدفق البيانات (DFD):** [`DFD_Context_Diagram.png`](./docs/DFD_Context_Diagram.png) و [`DFD_Level_0.png`](./docs/DFD_Level_0.png)
+- **مخططات التتابع الـ 4:** تغطي `UC-1`, `UC-2`, `UC-4`, والمخطط الرابع الجديد لـ **`UC-5: Schedule Fitness Class`** ([`Seq_3_UC5_Schedule_Fitness_Class.png`](./docs/Seq_3_UC5_Schedule_Fitness_Class.png)) مع [`Seq_4_UC2_UC5_Trainer_Roster_PT.png`](./docs/Seq_4_UC2_UC5_Trainer_Roster_PT.png).
 
 لم تتم إضافة أي ميزات عشوائية خارج نطاق الوثيقة؛ بل يرتبط كل جدول في قاعدة البيانات، وكل نقطة API، وكل شاشة في الواجهة، وكل اختبار برمجي ارتباطاً مباشراً بمخططات ومتطلبات الـ SRS:
 
