@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+qrcode[pil]
+reportlab
+bcrypt
+cryptography
+httpx
